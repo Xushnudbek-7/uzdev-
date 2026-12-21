@@ -34,6 +34,27 @@ def get_operator_code(number):
     return digits[3:5]
 
 
+OPERATOR_NAMES = {
+    "90": "Beeline",
+    "91": "Beeline",
+    "93": "Ucell",
+    "94": "Ucell",
+    "97": "Mobiuz",
+    "98": "Perfectum",
+    "99": "Uzmobile",
+    "88": "Mobiuz",
+    "77": "Uzmobile",
+    "50": "Ucell",
+    "33": "Humans",
+    "55": "Uzmobile",
+}
+
+
+def get_operator_name(number):
+    code = get_operator_code(number)
+    return OPERATOR_NAMES.get(code, "Noma'lum operator")
+
+
 if __name__ == "__main__":
     phone = input("Telefon raqamini kiriting: ")
 
@@ -41,5 +62,6 @@ if __name__ == "__main__":
         print("Standart format:", normalize_phone(phone))
         print("Chiroyli format:", format_phone(phone))
         print("Operator kodi:", get_operator_code(phone))
+        print("Operator nomi (kod bo‘yicha):", get_operator_name(phone))
     except ValueError as error:
         print("Xato:", error)

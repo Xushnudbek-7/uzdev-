@@ -1,5 +1,5 @@
 import unittest
-from uzdev import normalize_phone, format_phone, get_operator_code
+from uzdev import normalize_phone, format_phone, get_operator_code, get_operator_name
 
 
 class TestPhoneTools(unittest.TestCase):
@@ -20,6 +20,10 @@ class TestPhoneTools(unittest.TestCase):
 
     def test_pretty_format(self):
         self.assertEqual(format_phone("901234567"), "+998 90 123 45 67")
+
+
+    def test_operator_name(self):
+        self.assertEqual(get_operator_name("901234567"), "Beeline")
 
     def test_operator_code(self):
         self.assertEqual(get_operator_code("901234567"), "90")

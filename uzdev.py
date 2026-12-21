@@ -57,7 +57,12 @@ def get_operator_code(number):
 
 def get_operator_name(number):
     code = get_operator_code(number)
-    return OPERATOR_NAMES.get(code, "Noma'lum operator")
+    name = OPERATOR_NAMES.get(code)
+
+    if name is None:
+        return "Noma'lum operator"
+
+    return name + " (prefiks bo'yicha)"
 
 
 if __name__ == "__main__":

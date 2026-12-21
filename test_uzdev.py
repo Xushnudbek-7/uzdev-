@@ -23,7 +23,7 @@ class TestPhoneTools(unittest.TestCase):
 
 
     def test_operator_name(self):
-        self.assertEqual(get_operator_name("901234567"), "Beeline")
+        self.assertEqual(get_operator_name("901234567"), "Beeline (prefiks bo'yicha)")
 
     def test_operator_code(self):
         self.assertEqual(get_operator_code("901234567"), "90")

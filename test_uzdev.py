@@ -1,20 +1,14 @@
 import unittest
-from uzdev import normalize_phone, format_phone
+from uzdev import normalize_phone, format_phone, get_operator_code
 
 
 class TestPhoneTools(unittest.TestCase):
 
     def test_nine_digit_number(self):
-        self.assertEqual(
-            normalize_phone("901234567"),
-            "+998901234567"
-        )
+        self.assertEqual(normalize_phone("901234567"), "+998901234567")
 
     def test_full_number(self):
-        self.assertEqual(
-            normalize_phone("+998 90 123 45 67"),
-            "+998901234567"
-        )
+        self.assertEqual(normalize_phone("+998 90 123 45 67"), "+998901234567")
 
     def test_invalid_number(self):
         with self.assertRaises(ValueError):
@@ -25,10 +19,10 @@ class TestPhoneTools(unittest.TestCase):
             normalize_phone("921234567")
 
     def test_pretty_format(self):
-        self.assertEqual(
-            format_phone("901234567"),
-            "+998 90 123 45 67"
-        )
+        self.assertEqual(format_phone("901234567"), "+998 90 123 45 67")
+
+    def test_operator_code(self):
+        self.assertEqual(get_operator_code("901234567"), "90")
 
 
 if __name__ == "__main__":

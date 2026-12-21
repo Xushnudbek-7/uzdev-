@@ -26,8 +26,12 @@ def normalize_phone(number):
 
 def format_phone(number):
     digits = normalize_phone(number)[1:]
-
     return f"+{digits[:3]} {digits[3:5]} {digits[5:8]} {digits[8:10]} {digits[10:12]}"
+
+
+def get_operator_code(number):
+    digits = normalize_phone(number)[1:]
+    return digits[3:5]
 
 
 if __name__ == "__main__":
@@ -36,5 +40,6 @@ if __name__ == "__main__":
     try:
         print("Standart format:", normalize_phone(phone))
         print("Chiroyli format:", format_phone(phone))
+        print("Operator kodi:", get_operator_code(phone))
     except ValueError as error:
         print("Xato:", error)

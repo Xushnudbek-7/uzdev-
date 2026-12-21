@@ -24,10 +24,17 @@ def normalize_phone(number):
     return "+" + digits
 
 
+def format_phone(number):
+    digits = normalize_phone(number)[1:]
+
+    return f"+{digits[:3]} {digits[3:5]} {digits[5:8]} {digits[8:10]} {digits[10:12]}"
+
+
 if __name__ == "__main__":
     phone = input("Telefon raqamini kiriting: ")
 
     try:
-        print("Natija:", normalize_phone(phone))
+        print("Standart format:", normalize_phone(phone))
+        print("Chiroyli format:", format_phone(phone))
     except ValueError as error:
         print("Xato:", error)

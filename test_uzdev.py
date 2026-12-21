@@ -29,5 +29,19 @@ class TestPhoneTools(unittest.TestCase):
         self.assertEqual(get_operator_code("901234567"), "90")
 
 
+
+    def test_empty_number(self):
+        with self.assertRaisesRegex(ValueError, "Telefon raqami kiritilmadi"):
+            normalize_phone("")
+
+    def test_wrong_country_code(self):
+        with self.assertRaisesRegex(ValueError, "O'zbekiston kodi noto'g'ri"):
+            normalize_phone("123901234567")
+
+    def test_unknown_operator(self):
+        with self.assertRaisesRegex(ValueError, "Operator kodi tanilmadi"):
+            normalize_phone("921234567")
+
+
 if __name__ == "__main__":
     unittest.main()

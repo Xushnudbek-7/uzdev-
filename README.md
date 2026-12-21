@@ -1,23 +1,54 @@
-# UZDEV
+# UZDEV 🇺🇿
 
-Open-source toolkit for Uzbek developers.
+**O‘zbekiston dasturchilari uchun ochiq kodli vositalar.**
 
-## Features
+UZDEV — dasturchilar uchun foydali va sodda vositalar to‘plami.
 
-- Uzbekistan phone number normalization.
-- Simple Python interface.
-- Lightweight and easy to use.
+## Imkoniyatlar
 
-## Installation
+- O‘zbekiston telefon raqamlarini yagona formatga keltirish.
+- Python asosida ishlash.
+- Sodda va qulay foydalanish.
+- Loyihani kengaytirish imkoniyati.
 
-Clone the repository:
+## Talablar
 
-    git clone https://github.com/YOUR_USERNAME/uzdev.git
+- Python 3.10 yoki undan yangi versiya.
 
-## Usage
+## O‘rnatish
+
+Loyihani yuklab oling:
+
+    git clone https://github.com/Xushnudbek-7/uzdev-.git
+    cd uzdev-
+
+## Foydalanish
+
+Dasturni ishga tushiring:
 
     python uzdev.py
 
-## License
+Telefon raqamini kiriting.
 
-MIT License
+Natija namunasi:
+
+    Telefon raqamini kiriting: 901234567
+    Natija: +998901234567
+
+Eslatma: Dastur raqam formatini tekshiradi, lekin uning faol ekanini aniqlamaydi.
+
+## Loyihaga hissa qo‘shish
+
+Siz quyidagi yo‘llar bilan yordam berishingiz mumkin:
+
+- Xatolar haqida xabar berish.
+- Yangi imkoniyatlar taklif qilish.
+- Kod va hujjatlarni yaxshilash.
+
+## Litsenziya
+
+MIT litsenziyasi.
+
+## Muallif
+
+[Xushnudbek-7](https://github.com/Xushnudbek-7)
